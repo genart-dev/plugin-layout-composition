@@ -21,9 +21,9 @@ All 10 guide types render as `test-renders/composition-guides.png`:
 
 ![All 10 composition guides](test-renders/composition-guides.png)
 
-Variations across orientations, patterns, and presets in `test-renders/composition-guides-variations.png`:
-
 ![Composition guide variations](test-renders/composition-guides-variations.png)
+
+Source files: [composition-guides.genart](test-renders/composition-guides.genart) · [composition-guides-variations.genart](test-renders/composition-guides-variations.genart)
 
 ## MCP Tools
 

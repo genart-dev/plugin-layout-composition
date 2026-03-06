@@ -1,0 +1,405 @@
+{
+  "genart": "1.2",
+  "id": "composition-guides",
+  "title": "Composition Guides Gallery",
+  "created": "2026-03-06T00:00:00Z",
+  "modified": "2026-03-06T00:00:00Z",
+  "renderer": { "type": "canvas2d" },
+  "canvas": { "width": 3060, "height": 886 },
+  "parameters": [],
+  "colors": [],
+  "state": { "seed": 1, "params": {}, "colorPalette": [] },
+  "algorithm": "function sketch(ctx, state) {\n  const W = 3060, H = 886, CW = 600, CH = 400, PAD = 10, LABEL_H = 28, COLS = 5;\n  ctx.fillStyle = '#f5f5f0';\n  ctx.fillRect(0, 0, W, H);\n  const count = 10;\n  for (let idx = 0; idx < count; idx++) {\n    const col = idx % COLS;\n    const row = Math.floor(idx / COLS);\n    const x = PAD + col * (CW + PAD);\n    const y = PAD + row * (CH + LABEL_H + PAD);\n    ctx.fillStyle = '#1a1a2e';\n    ctx.fillRect(x, y + LABEL_H, CW, CH);\n    ctx.strokeStyle = '#cccccc';\n    ctx.lineWidth = 0.5;\n    ctx.setLineDash([]);\n    ctx.strokeRect(x + 0.5, y + LABEL_H + 0.5, CW - 1, CH - 1);\n  }\n  return {};\n}",
+  "layers": [
+    {
+      "id": "title-0",
+      "type": "typography:text",
+      "name": "Title: Golden Spiral",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 16, "y": 13, "width": 588, "height": 16, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "text": "Golden Spiral",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#333333",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "title-1",
+      "type": "typography:text",
+      "name": "Title: Golden Triangle",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 626, "y": 13, "width": 588, "height": 16, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "text": "Golden Triangle",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#333333",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "title-2",
+      "type": "typography:text",
+      "name": "Title: Harmonic Armature",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 1236, "y": 13, "width": 588, "height": 16, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "text": "Harmonic Armature",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#333333",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "title-3",
+      "type": "typography:text",
+      "name": "Title: Rabatment",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 1846, "y": 13, "width": 588, "height": 16, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "text": "Rabatment",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#333333",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "title-4",
+      "type": "typography:text",
+      "name": "Title: Safe Margins",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 2456, "y": 13, "width": 588, "height": 16, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "text": "Safe Margins",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#333333",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "title-5",
+      "type": "typography:text",
+      "name": "Title: Flow Path",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 16, "y": 451, "width": 588, "height": 16, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "text": "Flow Path",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#333333",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "title-6",
+      "type": "typography:text",
+      "name": "Title: Musical Ratios",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 626, "y": 451, "width": 588, "height": 16, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "text": "Musical Ratios",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#333333",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "title-7",
+      "type": "typography:text",
+      "name": "Title: Dynamic Symmetry",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 1236, "y": 451, "width": 588, "height": 16, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "text": "Dynamic Symmetry",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#333333",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "title-8",
+      "type": "typography:text",
+      "name": "Title: Phi Grid",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 1846, "y": 451, "width": 588, "height": 16, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "text": "Phi Grid",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#333333",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "title-9",
+      "type": "typography:text",
+      "name": "Title: Diagonal Grid",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 2456, "y": 451, "width": 588, "height": 16, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "text": "Diagonal Grid",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#333333",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "golden-spiral",
+      "type": "guides:golden-spiral",
+      "name": "Golden Spiral",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 10, "y": 38, "width": 600, "height": 400, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "orientation": "top-left",
+        "showRectangles": true,
+        "turns": 8,
+        "guideColor": "rgba(0,200,255,0.5)",
+        "lineWidth": 1,
+        "dashPattern": "6,4"
+      }
+    },
+    {
+      "id": "golden-triangle",
+      "type": "guides:golden-triangle",
+      "name": "Golden Triangle",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 620, "y": 38, "width": 600, "height": 400, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "mirror": false,
+        "showIntersections": true,
+        "intersectionRadius": 5,
+        "guideColor": "rgba(0,200,255,0.5)",
+        "lineWidth": 1,
+        "dashPattern": "6,4"
+      }
+    },
+    {
+      "id": "armature",
+      "type": "guides:armature",
+      "name": "Harmonic Armature",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 1230, "y": 38, "width": 600, "height": 400, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "variant": "full",
+        "showIntersections": true,
+        "intersectionRadius": 5,
+        "guideColor": "rgba(0,200,255,0.5)",
+        "lineWidth": 1,
+        "dashPattern": "6,4"
+      }
+    },
+    {
+      "id": "rabatment",
+      "type": "guides:rabatment",
+      "name": "Rabatment",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 1840, "y": 38, "width": 600, "height": 400, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "fillColor": "rgba(0,200,255,0.05)",
+        "showFill": true,
+        "guideColor": "rgba(0,200,255,0.5)",
+        "lineWidth": 1,
+        "dashPattern": "6,4"
+      }
+    },
+    {
+      "id": "safe-margins",
+      "type": "guides:safe-margins",
+      "name": "Safe Margins",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 2450, "y": 38, "width": 600, "height": 400, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "preset": "title-safe",
+        "margin": 10,
+        "guideColor": "rgba(0,200,255,0.5)",
+        "lineWidth": 1,
+        "dashPattern": "6,4"
+      }
+    },
+    {
+      "id": "flow-path",
+      "type": "guides:flow-path",
+      "name": "Flow Path",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 10, "y": 476, "width": 600, "height": 400, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "pattern": "s-curve",
+        "direction": "normal",
+        "showArrows": true,
+        "tension": 0.5,
+        "guideColor": "rgba(0,200,255,0.5)",
+        "lineWidth": 1,
+        "dashPattern": "6,4"
+      }
+    },
+    {
+      "id": "musical-ratios",
+      "type": "guides:musical-ratios",
+      "name": "Musical Ratios",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 620, "y": 476, "width": 600, "height": 400, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "ratio": "double-diatessaron",
+        "divisions": "",
+        "showBothAxes": true,
+        "guideColor": "rgba(0,200,255,0.5)",
+        "lineWidth": 1,
+        "dashPattern": "6,4"
+      }
+    },
+    {
+      "id": "dynamic-symmetry",
+      "type": "guides:dynamic-symmetry",
+      "name": "Dynamic Symmetry",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 1230, "y": 476, "width": 600, "height": 400, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "rootRectangle": "auto",
+        "showBaroqueDiagonal": true,
+        "showSinisterDiagonal": true,
+        "showReciprocals": true,
+        "showIntersections": true,
+        "intersectionRadius": 5,
+        "guideColor": "rgba(0,200,255,0.5)",
+        "lineWidth": 1,
+        "dashPattern": "6,4"
+      }
+    },
+    {
+      "id": "phi-grid",
+      "type": "guides:phi-grid",
+      "name": "Phi Grid",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 1840, "y": 476, "width": 600, "height": 400, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "showIntersections": true,
+        "intersectionRadius": 4,
+        "guideColor": "rgba(0,200,255,0.5)",
+        "lineWidth": 1,
+        "dashPattern": "6,4"
+      }
+    },
+    {
+      "id": "diagonal-grid",
+      "type": "guides:diagonal-grid",
+      "name": "Diagonal Grid",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": { "x": 2450, "y": 476, "width": 600, "height": 400, "rotation": 0, "scaleX": 1, "scaleY": 1, "anchorX": 0, "anchorY": 0 },
+      "properties": {
+        "showDiamond": true,
+        "diamondColor": "rgba(0,200,255,0.08)",
+        "guideColor": "rgba(0,200,255,0.5)",
+        "lineWidth": 1,
+        "dashPattern": "6,4"
+      }
+    }
+  ]
+}
