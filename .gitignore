@@ -1,3 +1,7 @@
 node_modules/
 dist/
 *.tgz
+*.tsbuildinfo
+*.DS_Store
+package-lock.json
+.yarn/install-state.gz
