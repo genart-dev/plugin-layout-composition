@@ -1,6 +1,6 @@
 {
   "name": "@genart-dev/plugin-layout-composition",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Advanced composition guide plugin for genart.dev — golden spiral, armature, dynamic symmetry, and more",
   "type": "module",
   "main": "./dist/index.cjs",

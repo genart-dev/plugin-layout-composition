@@ -14,7 +14,7 @@ import { compositionMcpTools } from "./composition-tools.js";
 const layoutCompositionPlugin: DesignPlugin = {
   id: "layout-composition",
   name: "Layout Composition",
-  version: "0.1.0",
+  version: "0.2.0",
   tier: "free",
   description:
     "Advanced composition guides: golden spiral, golden triangle, harmonic armature, rabatment, safe margins, flow path, musical ratios, dynamic symmetry, phi grid, diagonal grid.",
@@ -66,3 +66,5 @@ export {
   musicalRatioPositions,
   PHI,
 } from "./math.js";
+export { analyzeNotan } from "./notan-analysis.js";
+export type { NotanResult } from "./notan-analysis.js";
